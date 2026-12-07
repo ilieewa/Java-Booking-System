@@ -9,9 +9,9 @@ public class HotelBooking implements Booking {
         System.out.print("Enter customer name: ");
         customerName = input.nextLine();
 
-        if (customerName.trim().isEmpty()) {
+        if (customerName.isEmpty()) {
             System.out.println("Name cannot be empty. Setting default name: Guest");
-            customerName = "Guest";
+           
         }
 
         System.out.print("Enter number of nights: ");
@@ -24,7 +24,7 @@ public class HotelBooking implements Booking {
         }
     }
 
-    @Override
+ 
     public void confirmBooking() {
         System.out.println("\nHotel Booking Confirmed!");
         System.out.println("Customer: " + customerName);
