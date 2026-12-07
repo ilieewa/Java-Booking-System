@@ -5,5 +5,5 @@ A Java-based booking system that allows users to book flight tickets and cinema 
 
 | Name | Responsibilities |
 |------|------------------|
-| Wajd Alharbi |Flight booking class ,cinema booking class,main(Flight & Cinema Booking, Polymorphism Implementati)|
+| Wajd Alharbi |Flight booking class ,cinema booking class,Main method (Flight & Cinema Booking, Polymorphism Implementati)|
 | Amnah Mohammed ||
