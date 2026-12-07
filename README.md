@@ -1,8 +1,9 @@
 # Java-Booking-System
 A Java-based booking system that allows users to book flight tickets and cinema tickets through a simple menu
 
-Team Members
+## Team Members
 
-Name	Responsibilities
-Wajd Alharbi	
-Amnah mohammed
+| Name | Responsibilities |
+|------|------------------|
+| Wajd Alharbi |Flight booking class ,cinema booking class,main(Flight & Cinema Booking, Polymorphism Implementati)|
+| Amnah Mohammed ||
