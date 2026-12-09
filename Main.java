@@ -16,14 +16,25 @@ public class Main {
         int choice = input.nextInt();
         input.nextLine();
 
+                // Polymorphism
+        Booking booking = null;
+
         if (choice == 1) {
-            hotel.enterDetails(input);
-            hotel.confirmBooking();
+            booking = hotel;
+
         } else if (choice == 2) {
+            booking = new FlightBooking();
 
         } else if (choice == 3) {
+            booking = new CinemaBooking();
+
         } else {
             System.out.println("Invalid choice.");
+        }
+
+        if (booking != null) {
+            booking.enterDetails(input);
+            booking.confirmBooking();
         }
 
         input.close();
