@@ -17,7 +17,7 @@ public class Main {
         Booking booking = null;
 
         if (choice == 1) {
-            booking = hotel;
+            booking = new HotelBooking();
 
         } else if (choice == 2) {
             booking = new FlightBooking();
