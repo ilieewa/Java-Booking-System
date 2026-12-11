@@ -4,9 +4,6 @@ public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // تعريف الأوبجكت في بداية main
-        HotelBooking hotel = new HotelBooking();
-
         System.out.println("Welcome to Smart Booking System");
         System.out.println("1. Hotel Booking");
         System.out.println("2. Flight Booking");
